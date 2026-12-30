@@ -52,9 +52,10 @@ manda, y la base se actualiza sola. Cada texto lleva `es` y `en`.
 
 ## Las cartas
 
-Primero se guardan en la base y después se mandan. Si el mail falla, la
-carta no se pierde: la API vuelve a intentar. Hay un límite de 5 por hora
-por persona y 200 por día en total.
+Primero se guardan en la base y después salen con
+[Resend](https://resend.com). Si el mail falla, la carta no se pierde: la
+API vuelve a intentar. Hay un límite de 5 por hora por persona y 200 por
+día en total.
 
 Este repositorio es público: el mail, las claves y los CV van en `.env` y
 en `cv/`, que Git ignora.
