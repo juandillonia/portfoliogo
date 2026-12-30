@@ -3,6 +3,7 @@ package letters
 import (
 	"context"
 	"log/slog"
+	"sync/atomic"
 	"time"
 )
 
@@ -10,6 +11,14 @@ const (
 	// checkInterval es cada cuánto se buscan cartas que quedaron pendientes.
 	checkInterval = time.Minute
 	sendTimeout   = 30 * time.Second
+)
+
+// Estados del correo, para ver desde afuera si la lechuza anda.
+const (
+	MailNotReady = "sin configurar"
+	MailWaiting  = "sin cartas por ahora"
+	MailWorking  = "funciona"
+	MailFailing  = "con problemas"
 )
 
 // Sender hace llegar una carta. Lo implementa el paquete mail.
@@ -24,14 +33,25 @@ type Office struct {
 	store  *Store
 	sender Sender
 	bell   chan struct{}
+	status atomic.Value
 }
 
 func NewOffice(store *Store, sender Sender) *Office {
-	return &Office{
+	office := &Office{
 		store:  store,
 		sender: sender,
 		bell:   make(chan struct{}, 1),
 	}
+	office.status.Store(MailWaiting)
+	if !sender.IsReady() {
+		office.status.Store(MailNotReady)
+	}
+	return office
+}
+
+// Status cuenta cómo salió el último envío.
+func (o *Office) Status() string {
+	return o.status.Load().(string)
 }
 
 // Ring avisa que hay una carta nueva.
@@ -47,6 +67,10 @@ func (o *Office) Run(ctx context.Context) {
 	if !o.sender.IsReady() {
 		slog.Warn("mail sin configurar: las cartas quedan guardadas")
 		return
+	}
+	// Si se reinició, quizás se corrigió lo que fallaba.
+	if err := o.store.Retry(ctx); err != nil {
+		slog.Error("no se pudieron reintentar las cartas", "error", err)
 	}
 	ticker := time.NewTicker(checkInterval)
 	defer ticker.Stop()
@@ -81,11 +105,13 @@ func (o *Office) deliver(ctx context.Context, letter Letter) error {
 	defer cancel()
 
 	if err := o.sender.Send(sendCtx, letter); err != nil {
+		o.status.Store(MailFailing)
 		wait := retryDelay(letter.Attempts)
 		slog.Warn("la lechuza volvió con la carta",
 			"carta", letter.ID, "reintento en", wait, "error", err)
 		return o.store.MarkFailed(ctx, letter.ID, err, wait)
 	}
+	o.status.Store(MailWorking)
 	slog.Info("carta entregada", "carta", letter.ID)
 	return o.store.MarkSent(ctx, letter.ID)
 }

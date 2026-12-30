@@ -55,7 +55,8 @@ manda, y la base se actualiza sola. Cada texto lleva `es` y `en`.
 
 Primero se guardan en la base y después salen con
 [Resend](https://resend.com). Si el mail falla, la carta no se pierde: la
-API vuelve a intentar. Hay un límite de 5 por hora por persona y 200 por
+API vuelve a intentar, y también al reiniciarse. `GET /api/health` dice si
+el correo funciona. Hay un límite de 5 por hora por persona y 200 por
 día en total.
 
 ## Despliegue

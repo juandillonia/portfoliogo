@@ -22,6 +22,7 @@ type LetterSaver interface {
 // LetterOffice se entera de que hay cartas por repartir.
 type LetterOffice interface {
 	Ring()
+	Status() string
 }
 
 // Dependencies es lo que la API necesita para funcionar.
@@ -39,7 +40,7 @@ func NewRouter(deps Dependencies) http.Handler {
 	routes := http.NewServeMux()
 	senders := newSenderHasher(deps.TrustProxy)
 
-	routes.HandleFunc("GET /api/health", handleHealth)
+	routes.HandleFunc("GET /api/health", handleHealth(deps.Office))
 	routes.HandleFunc("GET /api/portfolio", handlePortfolio(deps.Portfolio))
 	routes.HandleFunc("GET /api/cv/{language}", handleCV(deps.CVDir))
 	routes.HandleFunc(

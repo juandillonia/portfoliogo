@@ -87,6 +87,15 @@ func (s *Store) Pending(ctx context.Context) ([]Letter, error) {
 	return pgx.CollectRows(rows, pgx.RowToStructByName[Letter])
 }
 
+// Retry vuelve a poner en la fila las cartas que no se pudieron enviar.
+func (s *Store) Retry(ctx context.Context) error {
+	_, err := s.db.Exec(ctx, `
+		UPDATE letters
+		SET attempts = 0, next_attempt_at = now()
+		WHERE sent_at IS NULL`)
+	return err
+}
+
 func (s *Store) MarkSent(ctx context.Context, id int64) error {
 	_, err := s.db.Exec(ctx, `
 		UPDATE letters

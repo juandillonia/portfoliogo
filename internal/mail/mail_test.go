@@ -64,11 +64,29 @@ func TestSendDeliversLetter(t *testing.T) {
 	if html := received["html"].(string); strings.Contains(html, "<b>") {
 		t.Error("el nombre no se escapó en el HTML")
 	}
-	if key := headers.Get("Idempotency-Key"); key != "carta-7-1700000000" {
+	if key := headers.Get("Idempotency-Key"); key != "lechuza-7-1700000000" {
 		t.Errorf("Idempotency-Key = %q", key)
 	}
 	if key := headers.Get("Authorization"); key != "Bearer re_prueba" {
 		t.Errorf("Authorization = %q", key)
+	}
+}
+
+// MAIL_FROM sirve con nombre o sin nombre.
+func TestComposeAcceptsNamedSender(t *testing.T) {
+	const want = "Lechuzas <lechuza@example.com>"
+	for _, from := range []string{
+		"lechuza@example.com",
+		"Lechuza <lechuza@example.com>",
+	} {
+		sender := NewSender(config.Mail{APIKey: "x", From: from, To: "y"})
+		email, err := sender.compose(testLetter)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if email.From != want {
+			t.Errorf("con %q, From = %q", from, email.From)
+		}
 	}
 }
 

@@ -28,6 +28,8 @@ func (f *fakePost) Save(
 
 func (f *fakePost) Ring() { f.rings++ }
 
+func (f *fakePost) Status() string { return letters.MailWorking }
+
 func postLetter(post *fakePost, body string) int {
 	router := NewRouter(Dependencies{Letters: post, Office: post})
 	request := httptest.NewRequest(

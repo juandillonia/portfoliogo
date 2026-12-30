@@ -12,8 +12,13 @@ import (
 
 const maxLetterBytes = 32 << 10
 
-func handleHealth(w http.ResponseWriter, _ *http.Request) {
-	writeJSON(w, http.StatusOK, map[string]string{"status": "ok"})
+func handleHealth(office LetterOffice) http.HandlerFunc {
+	return func(w http.ResponseWriter, _ *http.Request) {
+		writeJSON(w, http.StatusOK, map[string]string{
+			"status": "ok",
+			"mail":   office.Status(),
+		})
+	}
 }
 
 func handlePortfolio(store PortfolioLoader) http.HandlerFunc {

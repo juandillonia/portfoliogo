@@ -7,6 +7,7 @@ import (
 	_ "embed"
 	"fmt"
 	"html/template"
+	netmail "net/mail"
 
 	"github.com/resend/resend-go/v3"
 
@@ -49,7 +50,7 @@ func (s *Sender) Send(ctx context.Context, letter letters.Letter) error {
 	// la API reintente.
 	options := &resend.SendEmailOptions{
 		IdempotencyKey: fmt.Sprintf(
-			"carta-%d-%d", letter.ID, letter.CreatedAt.Unix(),
+			"lechuza-%d-%d", letter.ID, letter.CreatedAt.Unix(),
 		),
 	}
 	_, err = s.client.Emails.SendWithOptions(ctx, email, options)
@@ -63,8 +64,13 @@ func (s *Sender) compose(
 	if err := letterTemplate.Execute(&html, letter); err != nil {
 		return nil, fmt.Errorf("armar el correo: %w", err)
 	}
+	// MAIL_FROM puede ser solo la dirección o traer también un nombre.
+	from, err := netmail.ParseAddress(s.settings.From)
+	if err != nil {
+		return nil, fmt.Errorf("MAIL_FROM no es una dirección: %w", err)
+	}
 	return &resend.SendEmailRequest{
-		From:    fmt.Sprintf("Lechuzas <%s>", s.settings.From),
+		From:    fmt.Sprintf("Lechuzas <%s>", from.Address),
 		To:      []string{s.settings.To},
 		ReplyTo: letter.Email,
 		Subject: "🦉 Una lechuza de " + letter.Name,
