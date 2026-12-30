@@ -10,12 +10,12 @@
 			"en": "Buenos Aires, Argentina"
 		},
 		"summary": {
-			"es": "Soy desarrollador desde 2019, enfocado en frontend con Vue.js. En Telecentro soy referente técnico del equipo de Smart TV, donde desarrollo aplicaciones de streaming y optimizo su rendimiento.",
-			"en": "I have been a developer since 2019, focused on frontend with Vue.js. At Telecentro I am the Smart TV tech lead, building streaming apps and optimizing their performance."
+			"es": "Soy desarrollador desde 2019 y me especializo en frontend con Vue.js. En Telecentro soy el referente técnico de Smart TV: hago las aplicaciones de streaming que se ven en el televisor y me ocupo de que anden rápido.",
+			"en": "I have been a developer since 2019, specialized in frontend with Vue.js. At Telecentro I am the Smart TV tech lead: I build the streaming apps people watch on their TVs and make sure they run fast."
 		},
 		"about": {
-			"es": "Me encanta hacer proyectos propios que puedan ayudar a otras personas. También me muevo en backend, programación orientada a objetos y diseño de bases de datos.",
-			"en": "I love building my own projects that can help other people. I am also comfortable with backend work, object-oriented programming and database design."
+			"es": "Fuera del trabajo hago proyectos propios, de punta a punta: la interfaz, el servidor y la base de datos. Los que más me gustan son los que le resuelven algo a otra persona.",
+			"en": "Outside of work I build my own projects end to end: the interface, the server and the database. My favorites are the ones that solve something for someone else."
 		},
 		"linkedin": "https://www.linkedin.com/in/juancruzdillon",
 		"languages": {
@@ -37,18 +37,18 @@
 			},
 			"highlights": {
 				"es": [
-					"Desarrollo las aplicaciones de TPlay para Smart TV y web, participo en mobile y acompaño al equipo en las decisiones técnicas.",
-					"Migré los proyectos de Vue 2 a Vue 3 y optimicé los reproductores: de 250 MB a 30-50 MB de memoria en reproducción continua.",
-					"Gestiono la integración y certificación para Samsung Tizen, LG webOS e Hisense VIDAA.",
+					"Desarrollo las aplicaciones de TPlay para Smart TV y web, participo en mobile y guío al equipo en las decisiones técnicas.",
+					"Migré los proyectos de Vue 2 a Vue 3 y bajé la memoria de los reproductores de 250 MB a 30-50 MB en reproducción continua.",
+					"Llevo la integración y la certificación con Samsung Tizen, LG webOS e Hisense VIDAA.",
 					"Automatizo despliegues junto a DevOps y desarrollo agentes de IA para procesos internos.",
-					"Desarrollé el frontend del nuevo Portal Cautivo WiFi y hoy soy responsable de su mantenimiento."
+					"Hice el frontend del nuevo Portal Cautivo WiFi y hoy estoy a cargo de su mantenimiento."
 				],
 				"en": [
-					"I build the TPlay apps for Smart TV and web, contribute to mobile and guide the team's technical decisions.",
-					"I migrated the projects from Vue 2 to Vue 3 and optimized the media players: from 250 MB down to 30-50 MB of memory during continuous playback.",
-					"I manage integration and certification for Samsung Tizen, LG webOS and Hisense VIDAA.",
+					"I build the TPlay apps for Smart TV and web, contribute to mobile and guide the team on technical decisions.",
+					"I migrated the projects from Vue 2 to Vue 3 and cut the media players' memory from 250 MB to 30-50 MB during continuous playback.",
+					"I run integration and certification with Samsung Tizen, LG webOS and Hisense VIDAA.",
 					"I automate deployments with DevOps and build AI agents for internal processes.",
-					"I built the new WiFi Captive Portal frontend and currently lead its maintenance."
+					"I built the frontend of the new WiFi Captive Portal and now lead its maintenance."
 				]
 			},
 			"tags": {
@@ -83,14 +83,14 @@
 			},
 			"highlights": {
 				"es": [
-					"Desarrollé sistemas de RR. HH., Finanzas y administración de personal.",
+					"Desarrollé los sistemas de Recursos Humanos, Finanzas y administración de personal.",
 					"Automaticé la liquidación de haberes y la gestión de nómina con ASP Classic y PHP.",
-					"Implementé flujos ETL con SSIS para unificar datos y generé reportes con Power BI."
+					"Unifiqué datos con flujos ETL en SSIS y armé los reportes en Power BI."
 				],
 				"en": [
-					"I developed HR, Finance and staff management systems.",
+					"I developed the HR, Finance and staff management systems.",
 					"I automated payroll processing and management with Classic ASP and PHP.",
-					"I implemented ETL workflows with SSIS to unify data and built Power BI reports."
+					"I unified data with ETL workflows in SSIS and built the Power BI reports."
 				]
 			},
 			"tags": {
@@ -111,14 +111,14 @@
 			},
 			"highlights": {
 				"es": [
-					"Desarrollé un CRM con Low Code (Creatio) y .NET MVC.",
-					"Me ocupé de integraciones con Web API y SQL Server, migración de datos y digitalización de procesos comerciales.",
-					"Di soporte técnico, mantenimiento evolutivo y resolución de incidentes."
+					"Desarrollé un CRM con .NET MVC y la plataforma low-code Creatio.",
+					"Lo integré con otros sistemas mediante Web API y SQL Server, migré datos y digitalicé procesos comerciales.",
+					"Di soporte técnico, resolví incidentes y sumé mejoras."
 				],
 				"en": [
-					"I developed a CRM with Low-Code (Creatio) and .NET MVC.",
-					"I handled Web API and SQL Server integrations, data migration and the digitization of sales processes.",
-					"I provided technical support, enhancements and issue resolution."
+					"I developed a CRM with .NET MVC and the low-code platform Creatio.",
+					"I integrated it with other systems through Web API and SQL Server, migrated data and digitized sales processes.",
+					"I provided technical support, resolved incidents and shipped improvements."
 				]
 			},
 			"tags": {
@@ -143,12 +143,30 @@
 				"en": "Search engine for used and new cars in Argentina"
 			},
 			"description": {
-				"es": "Reúne avisos de distintas fuentes, filtra los engañosos y muestra primero los que más valen la pena. Se busca escribiendo en palabras comunes, y suma comparador, precio justo, simulador de cuotas y un panel para agencias.",
-				"en": "It gathers listings from different sources, filters out misleading ones and shows the best value first. You search in plain words, and it adds a comparator, fair prices, a payment simulator and a dashboard for dealers."
+				"es": "Escribís lo que necesitás con tus palabras, como \"algo familiar y económico\", y Autika busca en avisos de distintas fuentes, descarta los engañosos y muestra primero los que más convienen. También compara autos, estima el precio justo, simula cuotas y tiene un panel para agencias. Por detrás son varios microservicios en Go.",
+				"en": "You type what you need in your own words, like \"something cheap for the family\", and Autika searches listings from different sources, drops the misleading ones and shows the best deals first. It also compares cars, estimates a fair price, simulates payments and has a dashboard for dealers. Behind it there are several microservices in Go."
 			},
 			"tags": {
-				"es": ["Microservicios", "BFF", "PostgreSQL", "IA"],
-				"en": ["Microservices", "BFF", "PostgreSQL", "AI"]
+				"es": [
+					"React",
+					"TypeScript",
+					"Vite",
+					"Three.js",
+					"Go",
+					"PostgreSQL",
+					"Supabase",
+					"Gemini"
+				],
+				"en": [
+					"React",
+					"TypeScript",
+					"Vite",
+					"Three.js",
+					"Go",
+					"PostgreSQL",
+					"Supabase",
+					"Gemini"
+				]
 			},
 			"url": "https://autika.ar"
 		},
@@ -167,12 +185,34 @@
 				"en": "Sales, cash register and stock for small shops"
 			},
 			"description": {
-				"es": "Sistema de gestión para kioscos, ferreterías, almacenes y bares. Cobra con QR, factura con ARCA, controla el stock y sigue vendiendo sin conexión. Clara, su asistente con IA, responde sobre el negocio.",
-				"en": "A management system for kiosks, hardware stores, groceries and bars. It takes QR payments, issues ARCA invoices, tracks stock and keeps selling offline. Clara, its AI assistant, answers questions about the business."
+				"es": "Un sistema de gestión para kioscos, almacenes, ferreterías y bares, que hago con amigos. Cobra con QR de Mercado Pago, emite facturas de ARCA, controla el stock y sigue vendiendo aunque se corte internet. Clara, su asistente con IA, contesta preguntas sobre el negocio.",
+				"en": "A management system for kiosks, groceries, hardware stores and bars that I build with friends. It takes Mercado Pago QR payments, issues ARCA invoices, tracks stock and keeps selling when the internet goes down. Clara, its AI assistant, answers questions about the business."
 			},
 			"tags": {
-				"es": ["Mercado Pago", "ARCA", "Offline", "IA"],
-				"en": ["Mercado Pago", "ARCA", "Offline", "AI"]
+				"es": [
+					"React",
+					"TypeScript",
+					"Vite",
+					"Three.js",
+					"Go",
+					"SQLite",
+					"Claude",
+					"Whisper",
+					"Docker",
+					"Caddy"
+				],
+				"en": [
+					"React",
+					"TypeScript",
+					"Vite",
+					"Three.js",
+					"Go",
+					"SQLite",
+					"Claude",
+					"Whisper",
+					"Docker",
+					"Caddy"
+				]
 			},
 			"url": "https://cuentasclaras.dev"
 		},
@@ -191,12 +231,32 @@
 				"en": "The guide to Argentine streaming"
 			},
 			"description": {
-				"es": "Qué programa va a cada hora en Luzu TV, Olga y Vorterix, con reproductor en vivo, guías y estadísticas. Los horarios se calculan a partir de las transmisiones reales. Es independiente y no oficial.",
-				"en": "What is on, and when, at Luzu TV, Olga and Vorterix, with a live player, guides and statistics. Schedules are computed from the actual broadcasts. It is independent and unofficial."
+				"es": "Muestra qué programa hay a cada hora en Luzu TV, Olga y Vorterix, y deja verlo en vivo ahí mismo. Los horarios no se cargan a mano: se calculan a partir de las transmisiones reales de YouTube. Es independiente y no oficial.",
+				"en": "It shows what is on at every hour on Luzu TV, Olga and Vorterix, and lets you watch it live right there. Nobody types the schedule in: it is computed from the actual YouTube broadcasts. It is independent and unofficial."
 			},
 			"tags": {
-				"es": ["YouTube", "Vercel", "SEO"],
-				"en": ["YouTube", "Vercel", "SEO"]
+				"es": [
+					"Next.js",
+					"React",
+					"TypeScript",
+					"Tailwind CSS",
+					"Radix UI",
+					"YouTube Data API",
+					"GitHub Actions",
+					"Capacitor (Android)",
+					"Vercel"
+				],
+				"en": [
+					"Next.js",
+					"React",
+					"TypeScript",
+					"Tailwind CSS",
+					"Radix UI",
+					"YouTube Data API",
+					"GitHub Actions",
+					"Capacitor (Android)",
+					"Vercel"
+				]
 			},
 			"url": "https://streamy.com.ar"
 		},
@@ -215,12 +275,30 @@
 				"en": "Household finances, all in one place"
 			},
 			"description": {
-				"es": "Gastos, cuotas y tarjetas, presupuestos, proyecciones, obras y objetivos de ahorro en pesos y dólares. Se instala en el teléfono como una app.",
-				"en": "Expenses, installments and cards, budgets, forecasts, home improvements and savings goals in pesos and dollars. It installs on your phone like an app."
+				"es": "Reúne los gastos, las cuotas y las tarjetas de la casa, arma presupuestos y proyecciones, y sigue obras y objetivos de ahorro en pesos y en dólares. Se instala en el teléfono como una app y usa IA para analizar en qué se va la plata.",
+				"en": "It brings together household expenses, installments and cards, builds budgets and forecasts, and tracks home improvements and savings goals in pesos and dollars. It installs on your phone like an app and uses AI to analyze where the money goes."
 			},
 			"tags": {
-				"es": ["Firebase", "Firestore", "PWA"],
-				"en": ["Firebase", "Firestore", "PWA"]
+				"es": [
+					"Vue 3",
+					"Vue Router",
+					"Vite",
+					"Tailwind CSS",
+					"Node.js",
+					"Firebase",
+					"Firestore",
+					"Gemini"
+				],
+				"en": [
+					"Vue 3",
+					"Vue Router",
+					"Vite",
+					"Tailwind CSS",
+					"Node.js",
+					"Firebase",
+					"Firestore",
+					"Gemini"
+				]
 			},
 			"url": "https://tucasa.juancruzdillon.com.ar"
 		},
@@ -239,12 +317,26 @@
 				"en": "Streaming on the living room TV"
 			},
 			"description": {
-				"es": "Aplicaciones de streaming para Samsung Tizen, LG webOS, Hisense VIDAA y web. Migradas a Vue 3, con reproductores que pasaron de 250 MB a 30-50 MB de memoria.",
-				"en": "Streaming apps for Samsung Tizen, LG webOS, Hisense VIDAA and web. Migrated to Vue 3, with players that went from 250 MB down to 30-50 MB of memory."
+				"es": "Las aplicaciones de streaming de Telecentro para televisores Samsung, LG e Hisense, y para la web. Las migré de Vue 2 a Vue 3 y logré que los reproductores pasaran de 250 MB a 30-50 MB de memoria.",
+				"en": "Telecentro's streaming apps for Samsung, LG and Hisense TVs, and for the web. I migrated them from Vue 2 to Vue 3 and brought the media players down from 250 MB to 30-50 MB of memory."
 			},
 			"tags": {
-				"es": ["Vue 3", "Tizen", "webOS", "VIDAA"],
-				"en": ["Vue 3", "Tizen", "webOS", "VIDAA"]
+				"es": [
+					"Vue 3",
+					"Vite",
+					"Samsung Tizen",
+					"LG webOS",
+					"Hisense VIDAA",
+					"GitLab CI/CD"
+				],
+				"en": [
+					"Vue 3",
+					"Vite",
+					"Samsung Tizen",
+					"LG webOS",
+					"Hisense VIDAA",
+					"GitLab CI/CD"
+				]
 			},
 			"url": ""
 		},
@@ -263,12 +355,12 @@
 				"en": "The front door to the network"
 			},
 			"description": {
-				"es": "Frontend del nuevo portal cautivo, desarrollado junto al equipo de producto y con participación en las decisiones clave. Hoy soy responsable de su mantenimiento.",
-				"en": "Frontend of the new captive portal, built with the Product team and contributing to key decisions. I currently lead its maintenance."
+				"es": "La pantalla que aparece al conectarse al WiFi de Telecentro. Hice el frontend de la nueva versión junto al equipo de producto, participé en las decisiones clave y hoy estoy a cargo de su mantenimiento.",
+				"en": "The screen that greets you when you connect to Telecentro's WiFi. I built the frontend of the new version with the Product team, took part in the key decisions and now lead its maintenance."
 			},
 			"tags": {
-				"es": ["Frontend", "Producto"],
-				"en": ["Frontend", "Product"]
+				"es": [],
+				"en": []
 			},
 			"url": ""
 		}
@@ -282,8 +374,8 @@
 				"en": "The gym"
 			},
 			"description": {
-				"es": "Voy al gimnasio. Su patronus es un caballo: fuerza y constancia.",
-				"en": "I go to the gym. Its Patronus is a horse: strength and consistency."
+				"es": "Voy al gimnasio. Me tocó un caballo de patronus: fuerza y constancia, que es de lo que se trata.",
+				"en": "I go to the gym. Its Patronus is a horse: strength and consistency, which is what it is all about."
 			}
 		},
 		{
@@ -294,8 +386,8 @@
 				"en": "Building things that help"
 			},
 			"description": {
-				"es": "Me encanta hacer proyectos propios que puedan ayudar a otras personas. Su patronus es un ciervo: el que aparece cuando alguien lo necesita.",
-				"en": "I love making my own projects that can help other people. Its Patronus is a stag: the one that shows up when someone needs it."
+				"es": "Me encanta hacer proyectos propios que puedan ayudar a otras personas. El patronus es un ciervo, el que aparece cuando alguien lo necesita.",
+				"en": "I love making my own projects that can help other people. The Patronus is a stag, the one that shows up when someone needs it."
 			}
 		},
 		{
@@ -306,8 +398,8 @@
 				"en": "Cooking"
 			},
 			"description": {
-				"es": "La cocina es lo más parecido a una clase de Pociones. Su patronus es un zorro: curioso y con buen olfato.",
-				"en": "Cooking is the closest thing to a Potions class. Its Patronus is a fox: curious and with a good nose."
+				"es": "Me encanta cocinar: es lo más parecido que hay a una clase de Pociones. El patronus es un zorro, curioso y con buen olfato.",
+				"en": "I love cooking: it is the closest thing there is to a Potions class. The Patronus is a fox, curious and with a good nose."
 			}
 		}
 	],
