@@ -28,7 +28,8 @@ func (s *Store) Load(ctx context.Context) (Portfolio, error) {
 	var err error
 
 	content.Profile, err = queryOne[Profile](ctx, s.db, `
-		SELECT name, role, location, summary, about, languages, linkedin
+		SELECT name, role, location, summary, about, languages,
+			availability, linkedin
 		FROM profile`)
 	if err != nil {
 		return content, fmt.Errorf("leer perfil: %w", err)
@@ -96,10 +97,11 @@ func replaceAll(ctx context.Context, tx pgx.Tx, content Portfolio) error {
 	p := content.Profile
 	batch.Queue(`
 		INSERT INTO profile
-			(name, role, location, summary, about, languages, linkedin)
-		VALUES ($1, $2, $3, $4, $5, $6, $7)`,
+			(name, role, location, summary, about, languages,
+			availability, linkedin)
+		VALUES ($1, $2, $3, $4, $5, $6, $7, $8)`,
 		p.Name, p.Role, p.Location, p.Summary, p.About, p.Languages,
-		p.LinkedIn)
+		p.Availability, p.LinkedIn)
 
 	for i, e := range content.Experiences {
 		batch.Queue(`

@@ -25,13 +25,14 @@ type Portfolio struct {
 }
 
 type Profile struct {
-	Name      string `json:"name"`
-	Role      Text   `json:"role"`
-	Location  Text   `json:"location"`
-	Summary   Text   `json:"summary"`
-	About     Text   `json:"about"`
-	Languages Text   `json:"languages"`
-	LinkedIn  string `json:"linkedin" db:"linkedin"`
+	Name         string `json:"name"`
+	Role         Text   `json:"role"`
+	Location     Text   `json:"location"`
+	Summary      Text   `json:"summary"`
+	About        Text   `json:"about"`
+	Languages    Text   `json:"languages"`
+	Availability Text   `json:"availability"`
+	LinkedIn     string `json:"linkedin" db:"linkedin"`
 }
 
 type Experience struct {
