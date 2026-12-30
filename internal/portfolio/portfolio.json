@@ -303,6 +303,54 @@
 			"url": "https://tucasa.juancruzdillon.com.ar"
 		},
 		{
+			"id": "portfolio",
+			"name": {
+				"es": "Mi portfolio",
+				"en": "My portfolio"
+			},
+			"kind": {
+				"es": "Proyecto propio",
+				"en": "Personal project"
+			},
+			"tagline": {
+				"es": "El pensadero que estás recorriendo",
+				"en": "The Pensieve you are exploring"
+			},
+			"description": {
+				"es": "Este mismo sitio: un despacho en 3D donde cada frasco guarda un recuerdo. El agua del pensadero es una simulación de fluidos, los hechizos se dibujan con el mouse o el dedo y las texturas de piedra y madera se generan en el momento. La lechuza lleva tu carta a una API en Go, que la guarda en PostgreSQL. El código es público.",
+				"en": "This very site: a 3D office where every vial holds a memory. The water in the Pensieve is a fluid simulation, spells are drawn with the mouse or a finger, and the stone and wood textures are generated on the fly. The owl carries your letter to an API in Go, which stores it in PostgreSQL. The code is public."
+			},
+			"tags": {
+				"es": [
+					"Vue 3",
+					"TypeScript",
+					"Vite",
+					"Three.js",
+					"GLSL",
+					"GSAP",
+					"Go",
+					"PostgreSQL",
+					"Resend",
+					"Caddy",
+					"GitHub Actions"
+				],
+				"en": [
+					"Vue 3",
+					"TypeScript",
+					"Vite",
+					"Three.js",
+					"GLSL",
+					"GSAP",
+					"Go",
+					"PostgreSQL",
+					"Resend",
+					"Caddy",
+					"GitHub Actions"
+				]
+			},
+			"url": "https://github.com/juandillonia/portfolio"
+		},
+		{
 			"id": "tplay",
 			"name": {
 				"es": "TPlay",
