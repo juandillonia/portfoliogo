@@ -1,0 +1,24 @@
+[Unit]
+Description=API del portfolio
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+User=portfolio
+Group=portfolio
+EnvironmentFile=/etc/portfolio.env
+ExecStart=/opt/portfolio/bin/portfolio-api
+Restart=always
+RestartSec=3
+MemoryMax=256M
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

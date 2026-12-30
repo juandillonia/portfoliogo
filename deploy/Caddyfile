@@ -1,0 +1,34 @@
+# Se agrega al Caddyfile del servidor.
+juancruzdillon.com.ar {
+	encode zstd gzip
+	root * /var/www/portfolio/current
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		X-Frame-Options DENY
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+		defer
+	}
+
+	handle /api/* {
+		reverse_proxy 127.0.0.1:3020
+	}
+
+	# Los nombres de estos archivos cambian en cada versión.
+	handle /assets/* {
+		header Cache-Control "public, max-age=31536000, immutable"
+		file_server
+	}
+
+	handle {
+		header Cache-Control "no-cache"
+		try_files {path} /index.html
+		file_server
+	}
+}
+
+www.juancruzdillon.com.ar {
+	redir https://juancruzdillon.com.ar{uri} permanent
+}

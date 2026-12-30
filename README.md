@@ -33,6 +33,7 @@ internal/
 ├── letters/          Cartas: validación, guardado y reparto
 ├── mail/             Envío del mail y su plantilla HTML
 └── web/              Rutas, respuestas y límites de uso
+deploy/               Archivos y pasos para el servidor
 cv/                   cv-es.pdf y cv-en.pdf (no se suben al repositorio)
 ```
 
@@ -57,5 +58,20 @@ Primero se guardan en la base y después salen con
 API vuelve a intentar. Hay un límite de 5 por hora por persona y 200 por
 día en total.
 
+## Despliegue
+
+Corre en un VPS con Caddy, systemd y PostgreSQL. La API entra a la base por
+el socket local, sin contraseña.
+
+- `deploy/preparar-servidor.sh` deja listo el servidor, una sola vez.
+- Después, **Actions → Desplegar la API** prueba, compila, sube y activa. Si
+  la versión nueva no responde, vuelve sola a la anterior.
+- La web se despliega igual, desde el repositorio del frontend.
+- La configuración privada está en `/etc/portfolio.env`, solo en el servidor.
+  Para cambiarla: `sudo nano /etc/portfolio.env` y después
+  `sudo systemctl restart portfolio-api`.
+- Registros: `sudo journalctl -u portfolio-api -n 50`.
+
 Este repositorio es público: el mail, las claves y los CV van en `.env` y
-en `cv/`, que Git ignora.
+en `cv/`, que Git ignora, y los datos del servidor, en los secretos de
+GitHub.
