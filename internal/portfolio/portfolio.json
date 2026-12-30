@@ -1,0 +1,450 @@
+{
+	"profile": {
+		"name": "Juan Cruz Dillon",
+		"role": {
+			"es": "Frontend Engineer",
+			"en": "Frontend Engineer"
+		},
+		"location": {
+			"es": "Buenos Aires, Argentina",
+			"en": "Buenos Aires, Argentina"
+		},
+		"summary": {
+			"es": "Soy desarrollador desde 2019, enfocado en frontend con Vue.js. En Telecentro soy referente técnico del equipo de Smart TV, donde desarrollo aplicaciones de streaming y optimizo su rendimiento.",
+			"en": "I have been a developer since 2019, focused on frontend with Vue.js. At Telecentro I am the Smart TV tech lead, building streaming apps and optimizing their performance."
+		},
+		"about": {
+			"es": "Me encanta hacer proyectos propios que puedan ayudar a otras personas. También me muevo en backend, programación orientada a objetos y diseño de bases de datos.",
+			"en": "I love building my own projects that can help other people. I am also comfortable with backend work, object-oriented programming and database design."
+		},
+		"linkedin": "https://www.linkedin.com/in/juancruzdillon",
+		"languages": {
+			"es": "Español nativo · Inglés B1",
+			"en": "Native Spanish · English B1"
+		}
+	},
+	"experiences": [
+		{
+			"id": "telecentro",
+			"company": "Telecentro",
+			"role": {
+				"es": "Frontend Engineer · Referente técnico de Smart TV",
+				"en": "Frontend Engineer · Smart TV Tech Lead"
+			},
+			"period": {
+				"es": "Oct. 2021 – actualidad",
+				"en": "Oct 2021 – present"
+			},
+			"highlights": {
+				"es": [
+					"Desarrollo las aplicaciones de TPlay para Smart TV y web, participo en mobile y acompaño al equipo en las decisiones técnicas.",
+					"Migré los proyectos de Vue 2 a Vue 3 y optimicé los reproductores: de 250 MB a 30-50 MB de memoria en reproducción continua.",
+					"Gestiono la integración y certificación para Samsung Tizen, LG webOS e Hisense VIDAA.",
+					"Automatizo despliegues junto a DevOps y desarrollo agentes de IA para procesos internos.",
+					"Desarrollé el frontend del nuevo Portal Cautivo WiFi y hoy soy responsable de su mantenimiento."
+				],
+				"en": [
+					"I build the TPlay apps for Smart TV and web, contribute to mobile and guide the team's technical decisions.",
+					"I migrated the projects from Vue 2 to Vue 3 and optimized the media players: from 250 MB down to 30-50 MB of memory during continuous playback.",
+					"I manage integration and certification for Samsung Tizen, LG webOS and Hisense VIDAA.",
+					"I automate deployments with DevOps and build AI agents for internal processes.",
+					"I built the new WiFi Captive Portal frontend and currently lead its maintenance."
+				]
+			},
+			"tags": {
+				"es": [
+					"Vue 3",
+					"Vite",
+					"Tizen",
+					"webOS",
+					"VIDAA",
+					"GitLab CI/CD"
+				],
+				"en": [
+					"Vue 3",
+					"Vite",
+					"Tizen",
+					"webOS",
+					"VIDAA",
+					"GitLab CI/CD"
+				]
+			}
+		},
+		{
+			"id": "ort",
+			"company": "ORT Argentina",
+			"role": {
+				"es": "Full Stack Developer",
+				"en": "Full Stack Developer"
+			},
+			"period": {
+				"es": "Ene. 2020 – oct. 2021",
+				"en": "Jan 2020 – Oct 2021"
+			},
+			"highlights": {
+				"es": [
+					"Desarrollé sistemas de RR. HH., Finanzas y administración de personal.",
+					"Automaticé la liquidación de haberes y la gestión de nómina con ASP Classic y PHP.",
+					"Implementé flujos ETL con SSIS para unificar datos y generé reportes con Power BI."
+				],
+				"en": [
+					"I developed HR, Finance and staff management systems.",
+					"I automated payroll processing and management with Classic ASP and PHP.",
+					"I implemented ETL workflows with SSIS to unify data and built Power BI reports."
+				]
+			},
+			"tags": {
+				"es": ["PHP", "ASP Classic", "SQL Server", "SSIS", "Power BI"],
+				"en": ["PHP", "ASP Classic", "SQL Server", "SSIS", "Power BI"]
+			}
+		},
+		{
+			"id": "gbc",
+			"company": "Global Business Consulting",
+			"role": {
+				"es": "CRM Software Developer",
+				"en": "CRM Software Developer"
+			},
+			"period": {
+				"es": "Ene. 2019 – ene. 2020",
+				"en": "Jan 2019 – Jan 2020"
+			},
+			"highlights": {
+				"es": [
+					"Desarrollé un CRM con Low Code (Creatio) y .NET MVC.",
+					"Me ocupé de integraciones con Web API y SQL Server, migración de datos y digitalización de procesos comerciales.",
+					"Di soporte técnico, mantenimiento evolutivo y resolución de incidentes."
+				],
+				"en": [
+					"I developed a CRM with Low-Code (Creatio) and .NET MVC.",
+					"I handled Web API and SQL Server integrations, data migration and the digitization of sales processes.",
+					"I provided technical support, enhancements and issue resolution."
+				]
+			},
+			"tags": {
+				"es": [".NET MVC", "Creatio", "Web API", "SQL Server"],
+				"en": [".NET MVC", "Creatio", "Web API", "SQL Server"]
+			}
+		}
+	],
+	"projects": [
+		{
+			"id": "autika",
+			"name": {
+				"es": "Autika",
+				"en": "Autika"
+			},
+			"kind": {
+				"es": "Proyecto propio",
+				"en": "Personal project"
+			},
+			"tagline": {
+				"es": "Buscador de autos usados y nuevos en Argentina",
+				"en": "Search engine for used and new cars in Argentina"
+			},
+			"description": {
+				"es": "Reúne avisos de distintas fuentes, filtra los engañosos y muestra primero los que más valen la pena. Se busca escribiendo en palabras comunes, y suma comparador, precio justo, simulador de cuotas y un panel para agencias.",
+				"en": "It gathers listings from different sources, filters out misleading ones and shows the best value first. You search in plain words, and it adds a comparator, fair prices, a payment simulator and a dashboard for dealers."
+			},
+			"tags": {
+				"es": ["Microservicios", "BFF", "PostgreSQL", "IA"],
+				"en": ["Microservices", "BFF", "PostgreSQL", "AI"]
+			},
+			"url": "https://autika.ar"
+		},
+		{
+			"id": "cuentas-claras",
+			"name": {
+				"es": "Cuentas Claras",
+				"en": "Cuentas Claras"
+			},
+			"kind": {
+				"es": "Proyecto en equipo",
+				"en": "Team project"
+			},
+			"tagline": {
+				"es": "Ventas, caja y stock para comercios",
+				"en": "Sales, cash register and stock for small shops"
+			},
+			"description": {
+				"es": "Sistema de gestión para kioscos, ferreterías, almacenes y bares. Cobra con QR, factura con ARCA, controla el stock y sigue vendiendo sin conexión. Clara, su asistente con IA, responde sobre el negocio.",
+				"en": "A management system for kiosks, hardware stores, groceries and bars. It takes QR payments, issues ARCA invoices, tracks stock and keeps selling offline. Clara, its AI assistant, answers questions about the business."
+			},
+			"tags": {
+				"es": ["Mercado Pago", "ARCA", "Offline", "IA"],
+				"en": ["Mercado Pago", "ARCA", "Offline", "AI"]
+			},
+			"url": "https://cuentasclaras.dev"
+		},
+		{
+			"id": "streamy",
+			"name": {
+				"es": "Streamy",
+				"en": "Streamy"
+			},
+			"kind": {
+				"es": "Proyecto propio",
+				"en": "Personal project"
+			},
+			"tagline": {
+				"es": "La guía del streaming argentino",
+				"en": "The guide to Argentine streaming"
+			},
+			"description": {
+				"es": "Qué programa va a cada hora en Luzu TV, Olga y Vorterix, con reproductor en vivo, guías y estadísticas. Los horarios se calculan a partir de las transmisiones reales. Es independiente y no oficial.",
+				"en": "What is on, and when, at Luzu TV, Olga and Vorterix, with a live player, guides and statistics. Schedules are computed from the actual broadcasts. It is independent and unofficial."
+			},
+			"tags": {
+				"es": ["YouTube", "Vercel", "SEO"],
+				"en": ["YouTube", "Vercel", "SEO"]
+			},
+			"url": "https://streamy.com.ar"
+		},
+		{
+			"id": "tu-casa",
+			"name": {
+				"es": "TuCasa",
+				"en": "TuCasa"
+			},
+			"kind": {
+				"es": "Proyecto propio",
+				"en": "Personal project"
+			},
+			"tagline": {
+				"es": "Las finanzas del hogar, en un solo lugar",
+				"en": "Household finances, all in one place"
+			},
+			"description": {
+				"es": "Gastos, cuotas y tarjetas, presupuestos, proyecciones, obras y objetivos de ahorro en pesos y dólares. Se instala en el teléfono como una app.",
+				"en": "Expenses, installments and cards, budgets, forecasts, home improvements and savings goals in pesos and dollars. It installs on your phone like an app."
+			},
+			"tags": {
+				"es": ["Firebase", "Firestore", "PWA"],
+				"en": ["Firebase", "Firestore", "PWA"]
+			},
+			"url": "https://tucasa.juancruzdillon.com.ar"
+		},
+		{
+			"id": "tplay",
+			"name": {
+				"es": "TPlay",
+				"en": "TPlay"
+			},
+			"kind": {
+				"es": "En Telecentro",
+				"en": "At Telecentro"
+			},
+			"tagline": {
+				"es": "Streaming en el televisor de casa",
+				"en": "Streaming on the living room TV"
+			},
+			"description": {
+				"es": "Aplicaciones de streaming para Samsung Tizen, LG webOS, Hisense VIDAA y web. Migradas a Vue 3, con reproductores que pasaron de 250 MB a 30-50 MB de memoria.",
+				"en": "Streaming apps for Samsung Tizen, LG webOS, Hisense VIDAA and web. Migrated to Vue 3, with players that went from 250 MB down to 30-50 MB of memory."
+			},
+			"tags": {
+				"es": ["Vue 3", "Tizen", "webOS", "VIDAA"],
+				"en": ["Vue 3", "Tizen", "webOS", "VIDAA"]
+			},
+			"url": ""
+		},
+		{
+			"id": "portal-cautivo",
+			"name": {
+				"es": "Portal Cautivo WiFi",
+				"en": "WiFi Captive Portal"
+			},
+			"kind": {
+				"es": "En Telecentro",
+				"en": "At Telecentro"
+			},
+			"tagline": {
+				"es": "La puerta de entrada a la red",
+				"en": "The front door to the network"
+			},
+			"description": {
+				"es": "Frontend del nuevo portal cautivo, desarrollado junto al equipo de producto y con participación en las decisiones clave. Hoy soy responsable de su mantenimiento.",
+				"en": "Frontend of the new captive portal, built with the Product team and contributing to key decisions. I currently lead its maintenance."
+			},
+			"tags": {
+				"es": ["Frontend", "Producto"],
+				"en": ["Frontend", "Product"]
+			},
+			"url": ""
+		}
+	],
+	"hobbies": [
+		{
+			"id": "gym",
+			"patronus": "horse",
+			"name": {
+				"es": "El gimnasio",
+				"en": "The gym"
+			},
+			"description": {
+				"es": "Voy al gimnasio. Su patronus es un caballo: fuerza y constancia.",
+				"en": "I go to the gym. Its Patronus is a horse: strength and consistency."
+			}
+		},
+		{
+			"id": "projects",
+			"patronus": "stag",
+			"name": {
+				"es": "Crear cosas que ayuden",
+				"en": "Building things that help"
+			},
+			"description": {
+				"es": "Me encanta hacer proyectos propios que puedan ayudar a otras personas. Su patronus es un ciervo: el que aparece cuando alguien lo necesita.",
+				"en": "I love making my own projects that can help other people. Its Patronus is a stag: the one that shows up when someone needs it."
+			}
+		},
+		{
+			"id": "cooking",
+			"patronus": "fox",
+			"name": {
+				"es": "Cocinar",
+				"en": "Cooking"
+			},
+			"description": {
+				"es": "La cocina es lo más parecido a una clase de Pociones. Su patronus es un zorro: curioso y con buen olfato.",
+				"en": "Cooking is the closest thing to a Potions class. Its Patronus is a fox: curious and with a good nose."
+			}
+		}
+	],
+	"education": [
+		{
+			"id": "palermo",
+			"title": {
+				"es": "Licenciatura en Administración de Empresas y Sistemas",
+				"en": "B.S. in Business Administration and Systems"
+			},
+			"place": "Universidad de Palermo",
+			"period": {
+				"es": "2020 – en curso, finaliza en dic. 2028",
+				"en": "2020 – present, expected Dec 2028"
+			}
+		},
+		{
+			"id": "brown",
+			"title": {
+				"es": "Técnico en Informática Profesional y Personal",
+				"en": "Technical Diploma in Personal & Professional IT"
+			},
+			"place": "E. T. 36 D. E. 15 Almirante Guillermo Brown",
+			"period": {
+				"es": "2013 – 2018",
+				"en": "2013 – 2018"
+			}
+		},
+		{
+			"id": "scrum",
+			"title": {
+				"es": "Scrum Foundations Professional Certificate (SFPC)",
+				"en": "Scrum Foundations Professional Certificate (SFPC)"
+			},
+			"place": "CertiProf",
+			"period": {
+				"es": "Certificación",
+				"en": "Certification"
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "frontend",
+			"name": {
+				"es": "Frontend",
+				"en": "Frontend"
+			},
+			"items": {
+				"es": [
+					"Vue.js 2 y 3",
+					"Vite",
+					"React.js",
+					"JavaScript",
+					"HTML",
+					"CSS",
+					"Webpack",
+					"Babel",
+					"Creatio",
+					"Cordova"
+				],
+				"en": [
+					"Vue.js 2 & 3",
+					"Vite",
+					"React.js",
+					"JavaScript",
+					"HTML",
+					"CSS",
+					"Webpack",
+					"Babel",
+					"Creatio",
+					"Cordova"
+				]
+			}
+		},
+		{
+			"id": "backend",
+			"name": {
+				"es": "Backend y datos",
+				"en": "Backend and data"
+			},
+			"items": {
+				"es": [
+					"Node.js",
+					"PHP",
+					"ASP Classic",
+					".NET MVC",
+					"Web API",
+					"SQL Server",
+					"SSIS (ETL)"
+				],
+				"en": [
+					"Node.js",
+					"PHP",
+					"ASP Classic",
+					".NET MVC",
+					"Web API",
+					"SQL Server",
+					"SSIS (ETL)"
+				]
+			}
+		},
+		{
+			"id": "platforms",
+			"name": {
+				"es": "CI/CD y plataformas",
+				"en": "CI/CD and platforms"
+			},
+			"items": {
+				"es": [
+					"GitLab CI/CD",
+					"ArgoCD",
+					"Harbor",
+					"Tizen",
+					"webOS",
+					"VIDAA"
+				],
+				"en": [
+					"GitLab CI/CD",
+					"ArgoCD",
+					"Harbor",
+					"Tizen",
+					"webOS",
+					"VIDAA"
+				]
+			}
+		},
+		{
+			"id": "ai",
+			"name": {
+				"es": "Inteligencia artificial",
+				"en": "Artificial intelligence"
+			},
+			"items": {
+				"es": ["Codex", "Claude Code", "Gemini", "Agentes propios"],
+				"en": ["Codex", "Claude Code", "Gemini", "Custom agents"]
+			}
+		}
+	]
+}

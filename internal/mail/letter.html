@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+	<body style="margin: 0; padding: 32px 12px; background: #10161d">
+		<table
+			role="presentation"
+			align="center"
+			width="560"
+			style="
+				max-width: 560px;
+				width: 100%;
+				background: #e4d2a6;
+				color: #33200d;
+				font: 18px/1.6 Georgia, serif;
+			"
+		>
+			<tr>
+				<td style="padding: 40px">
+					<p style="margin: 0 0 24px; font-style: italic">
+						Llegó una lechuza a tu ventana.
+					</p>
+					<div style="white-space: pre-wrap">{{.Message}}</div>
+					<p style="margin: 32px 0 0">
+						<strong>{{.Name}}</strong><br />
+						<a href="mailto:{{.Email}}" style="color: #8d1319">
+							{{.Email}}
+						</a>
+					</p>
+				</td>
+			</tr>
+		</table>
+	</body>
+</html>
